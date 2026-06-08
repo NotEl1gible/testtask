@@ -1,0 +1,27 @@
+# secrets — never commit
+.env
+credentials.json
+token.json
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# logs / output
+*.log
+logs/
+
+# nodriver Chrome user-data dir — contains live Google session cookies
+# (NID/CONSENT/SOCS), Login Data, and ~300 MB of profile state. Critical
+# never to commit: would leak the operator's browser session and bloat
+# the repo. Default path is configurable via NODRIVER_USER_DATA_DIR;
+# both the default and the most common opt-ins are covered here.
+.nodriver_profile/
+.nodriver_profile_*/
+
+# playwright browsers / installer cache (in case anyone exports them locally)
+.playwright/
+ms-playwright/
